@@ -1,6 +1,8 @@
 {
   "name": "dotfiles",
-  "owner": { "name": "Luke Miloszewski" },
+  "owner": {
+    "name": "Luke Miloszewski"
+  },
   "metadata": {
     "description": "Personal agent workstation plugins",
     "pluginRoot": "plugins"
@@ -10,6 +12,11 @@
       "name": "lmux",
       "description": "tmux pane orchestration and cross-agent messaging via lmux",
       "source": "./plugins/lmux"
+    },
+    {
+      "name": "slides",
+      "description": "Markdown deck to reveal.js slides with charts, diagrams, code and math",
+      "source": "./plugins/slides"
     }
   ]
 }

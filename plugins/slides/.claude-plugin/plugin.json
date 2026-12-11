@@ -1,0 +1,6 @@
+{
+  "name": "slides",
+  "version": "1.0.0",
+  "description": "Markdown deck to reveal.js slides with charts, diagrams, code and math",
+  "author": { "name": "Luke Miloszewski" }
+}
