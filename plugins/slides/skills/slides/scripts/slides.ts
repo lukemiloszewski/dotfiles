@@ -80,7 +80,7 @@ export function main(argv: string[], root: string = repositoryRoot()): number {
     const current = existsSync(outcome.output) ? readFileSync(outcome.output, "utf8") : null;
     if (current !== outcome.html) {
       failed = true;
-      console.error(`${name}: ${path.relative(root, outcome.output)} is stale; run make slides`);
+      console.error(`${name}: ${path.relative(root, outcome.output)} is stale; rebuild it`);
       continue;
     }
     console.log(`${name}: ok`);

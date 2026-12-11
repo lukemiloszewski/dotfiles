@@ -6,7 +6,7 @@ description: Write a slide deck as markdown and build it into a reveal.js page w
 # Slides
 
 A deck is one markdown file, `docs/slides/<topic>/README.md`. GitHub renders it as a document; the
-build turns it into `index.html` beside it. Commit both; `make slides-check` fails on a stale page.
+build turns it into `index.html` beside it. Commit both; `check` fails on a stale page.
 
 Nobody narrates a deck. People open it from a link and read it alone, so every slide must explain
 itself.
