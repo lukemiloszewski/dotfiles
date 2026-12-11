@@ -35,7 +35,7 @@ export function renderPage(deck: Deck, mode: Mode = "cdn"): string {
     "<head>",
     '<meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
-    '<meta name="generator" content="ia-dev slides">',
+    '<meta name="generator" content="slides">',
     `<title>${escape(deck.title)}</title>`,
     ...LIBRARIES.filter((library) => library.kind === "style").map((library) => include(library, mode)),
     `<style>${readFileSync(path.join(ASSETS, "theme.css"), "utf8")}</style>`,

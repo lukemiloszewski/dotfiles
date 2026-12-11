@@ -146,15 +146,12 @@ from 1.
 ## Commands
 
 ```bash
-make slides
-make slides-check
-make slides-test
+bun ${CLAUDE_PLUGIN_ROOT}/skills/slides/scripts/slides.ts build docs/slides/<topic>/README.md
 bun ${CLAUDE_PLUGIN_ROOT}/skills/slides/scripts/slides.ts build docs/slides/<topic>/README.md --inline --out /tmp/deck.html
+bun test ${CLAUDE_PLUGIN_ROOT}/skills/slides/scripts/test
 ```
 
-`make slides` builds every deck; `make slides-check` (run in CI) fails on a problem or a stale page;
-`make slides-test` runs the tool's tests. `--inline` puts the libraries in the page for offline
-use; never commit an inline page.
+`--inline` puts the libraries in the page for offline use; never commit an inline page.
 
 ## Look at it
 
@@ -163,7 +160,7 @@ inline build in a container:
 
 ```bash
 podman run --rm -v "$PWD/shots":/work:Z --entrypoint chromium-browser \
-  ninetyone.jfrog.io/docker-hub/zenika/alpine-chrome:latest --headless --no-sandbox \
+  docker.io/zenika/alpine-chrome:latest --headless --no-sandbox \
   --window-size=1280,720 --virtual-time-budget=4000 \
   --screenshot=/work/s7.png "file:///work/deck.html#/7/0/2"
 ```
